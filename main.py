@@ -12,12 +12,12 @@ if sys.platform == 'win32':
 llm = LLM(
     model="deepseek/deepseek-chat",
     base_url="https://api.deepseek.com",
-    api_key="sk-630f4bca5cad4a3b806a710c0b67a586" # 建议后续移至环境变量
+    api_key="sk-XXX" # 建议后续移至环境变量
 )
 
 # 1. 配置 API Keys
-os.environ["OPENAI_API_KEY"] = "sk-630f4bca5cad4a3b806a710c0b67a586"
-os.environ["SERPER_API_KEY"] = "8325edc7b6b4e038f73a138c8adca76ccf043c16" # 用于搜索
+os.environ["OPENAI_API_KEY"] = "sk-XXX"
+os.environ["SERPER_API_KEY"] = "XXX" # 用于搜索
 
 # 2. 初始化搜索工具
 search_tool = SerperDevTool()
